@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:18:59+00:00",
+ "generated_at": "2026-12-05T21:05:00+00:00",
  "prior_season": 2025,
  "prior_weight_games": 4,
  "qbs": {
@@ -649,8 +649,8 @@
   },
   {
    "away": "LAC",
-   "away_qb_id": "00-0040464",
-   "away_qb_name": "DJ Uiagalelei",
+   "away_qb_id": "00-0036355",
+   "away_qb_name": "Justin Herbert",
    "away_rest": 7,
    "div_game": false,
    "game_id": "2026_13_LAC_TB",
@@ -973,8 +973,8 @@
   },
   {
    "away": "LAC",
-   "away_qb_id": "00-0040464",
-   "away_qb_name": "DJ Uiagalelei",
+   "away_qb_id": "00-0036355",
+   "away_qb_name": "Justin Herbert",
    "away_rest": 7,
    "div_game": true,
    "game_id": "2026_14_LAC_LV",
