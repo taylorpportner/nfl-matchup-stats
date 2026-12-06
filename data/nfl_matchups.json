@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:05:00+00:00",
+ "generated_at": "2026-12-06T21:03:19+00:00",
  "prior_season": 2025,
  "prior_weight_games": 4,
  "qbs": {
@@ -648,42 +648,6 @@
    "week": 13
   },
   {
-   "away": "LAC",
-   "away_qb_id": "00-0036355",
-   "away_qb_name": "Justin Herbert",
-   "away_rest": 7,
-   "div_game": false,
-   "game_id": "2026_13_LAC_TB",
-   "gameday": "2026-12-06",
-   "gametime": "13:00",
-   "home": "TB",
-   "home_qb_id": "00-0034855",
-   "home_qb_name": "Baker Mayfield",
-   "home_rest": 6,
-   "roof": "outdoors",
-   "stadium": "Raymond James Stadium",
-   "surface": "grass",
-   "week": 13
-  },
-  {
-   "away": "WAS",
-   "away_qb_id": "00-0039910",
-   "away_qb_name": "Jayden Daniels",
-   "away_rest": 7,
-   "div_game": false,
-   "game_id": "2026_13_WAS_TEN",
-   "gameday": "2026-12-06",
-   "gametime": "13:00",
-   "home": "TEN",
-   "home_qb_id": "00-0040676",
-   "home_qb_name": "Cam Ward",
-   "home_rest": 7,
-   "roof": "outdoors",
-   "stadium": "Nissan Stadium",
-   "surface": "grass",
-   "week": 13
-  },
-  {
    "away": "PHI",
    "away_qb_id": "00-0039398",
    "away_qb_name": "Joe Milton III",
@@ -1079,7 +1043,7 @@
      "value": 0.0527
     },
     "points_allowed_pg": {
-     "rank": 30,
+     "rank": 31,
      "value": 29.0515
     },
     "rush_epa": {
@@ -1158,7 +1122,7 @@
      "value": 0.0573
     },
     "points_allowed_pg": {
-     "rank": 24,
+     "rank": 25,
      "value": 25.3569
     },
     "rush_epa": {
@@ -1395,7 +1359,7 @@
      "value": 0.0465
     },
     "points_allowed_pg": {
-     "rank": 23,
+     "rank": 24,
      "value": 25.2275
     },
     "rush_epa": {
@@ -1553,7 +1517,7 @@
      "value": 0.071
     },
     "points_allowed_pg": {
-     "rank": 15,
+     "rank": 16,
      "value": 22.651
     },
     "rush_epa": {
@@ -1987,7 +1951,7 @@
      "value": 30.9131
     },
     "points_pg": {
-     "rank": 19,
+     "rank": 18,
      "value": 22.0667
     },
     "proe": {
@@ -2145,7 +2109,7 @@
      "value": 31.0378
     },
     "points_pg": {
-     "rank": 21,
+     "rank": 20,
      "value": 21.9154
     },
     "proe": {
@@ -2422,8 +2386,8 @@
      "value": 0.0505
     },
     "points_allowed_pg": {
-     "rank": 25,
-     "value": 25.4
+     "rank": 23,
+     "value": 24.95
     },
     "rush_epa": {
      "rank": 27,
@@ -2462,7 +2426,7 @@
     },
     "points_pg": {
      "rank": 31,
-     "value": 17.6392
+     "value": 17.3837
     },
     "proe": {
      "rank": 32,
@@ -3370,8 +3334,8 @@
      "value": 0.0552
     },
     "points_allowed_pg": {
-     "rank": 16,
-     "value": 22.9137
+     "rank": 15,
+     "value": 22.2748
     },
     "rush_epa": {
      "rank": 14,
@@ -3409,8 +3373,8 @@
      "value": 32.8432
     },
     "points_pg": {
-     "rank": 18,
-     "value": 22.1608
+     "rank": 19,
+     "value": 22.033
     },
     "proe": {
      "rank": 30,
@@ -3449,8 +3413,8 @@
      "value": 0.065
     },
     "points_allowed_pg": {
-     "rank": 31,
-     "value": 29.298
+     "rank": 30,
+     "value": 28.7036
     },
     "rush_epa": {
      "rank": 19,
@@ -3489,7 +3453,7 @@
     },
     "points_pg": {
      "rank": 28,
-     "value": 18.9216
+     "value": 19.366
     },
     "proe": {
      "rank": 26,
@@ -3528,8 +3492,8 @@
      "value": 0.0529
     },
     "points_allowed_pg": {
-     "rank": 20,
-     "value": 24.4078
+     "rank": 21,
+     "value": 24.6134
     },
     "rush_epa": {
      "rank": 16,
@@ -3567,8 +3531,8 @@
      "value": 30.019
     },
     "points_pg": {
-     "rank": 20,
-     "value": 21.9176
+     "rank": 21,
+     "value": 21.7788
     },
     "proe": {
      "rank": 15,
