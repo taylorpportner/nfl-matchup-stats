@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T03:53:24+00:00",
+ "generated_at": "2026-12-11T06:21:00+00:00",
  "prior_season": 2025,
  "prior_weight_games": 4,
  "qbs": {
@@ -76,10 +76,10 @@
    "team": "NYG"
   },
   "00-0029604": {
-   "cpoe": -0.36,
-   "dropbacks_current": 474,
+   "cpoe": -0.48,
+   "dropbacks_current": 514,
    "dropbacks_prior": 281,
-   "epa_dropback": 0.0678,
+   "epa_dropback": 0.0599,
    "name": "K.Cousins",
    "team": "MIN"
   },
@@ -380,10 +380,10 @@
    "team": "CHI"
   },
   "00-0038476": {
-   "cpoe": 0.75,
-   "dropbacks_current": 92,
+   "cpoe": -4.96,
+   "dropbacks_current": 128,
    "dropbacks_prior": 0,
-   "epa_dropback": -0.0676,
+   "epa_dropback": -0.1332,
    "name": "T.DeVito",
    "team": "NE"
   },
@@ -565,24 +565,6 @@
   }
  },
  "schedule": [
-  {
-   "away": "MIN",
-   "away_qb_id": "00-0029604",
-   "away_qb_name": "Kirk Cousins",
-   "away_rest": 4,
-   "div_game": false,
-   "game_id": "2026_14_MIN_NE",
-   "gameday": "2026-12-10",
-   "gametime": "20:15",
-   "home": "NE",
-   "home_qb_id": "00-0038476",
-   "home_qb_name": "Tommy DeVito",
-   "home_rest": 4,
-   "roof": "outdoors",
-   "stadium": "Gillette Stadium",
-   "surface": "fieldturf",
-   "week": 14
-  },
   {
    "away": "TB",
    "away_qb_id": "00-0034855",
@@ -1104,6 +1086,24 @@
    "stadium": "U.S. Bank Stadium",
    "surface": "sportturf",
    "week": 15
+  },
+  {
+   "away": "NE",
+   "away_qb_id": "00-0038476",
+   "away_qb_name": "Tommy DeVito",
+   "away_rest": 11,
+   "div_game": false,
+   "game_id": "2026_15_NE_KC",
+   "gameday": "2026-12-21",
+   "gametime": "20:15",
+   "home": "KC",
+   "home_qb_id": "00-0033873",
+   "home_qb_name": "Patrick Mahomes",
+   "home_rest": 8,
+   "roof": "outdoors",
+   "stadium": "GEHA Field at Arrowhead Stadium",
+   "surface": "grass",
+   "week": 15
   }
  ],
  "season": 2026,
@@ -1174,7 +1174,7 @@
      "value": 0.4652
     },
     "rush_epa": {
-     "rank": 19,
+     "rank": 18,
      "value": -0.0553
     },
     "success_rate": {
@@ -1249,7 +1249,7 @@
      "value": -6.1074
     },
     "red_zone_td_rate": {
-     "rank": 15,
+     "rank": 14,
      "value": 0.5836
     },
     "rush_epa": {
@@ -1312,7 +1312,7 @@
      "value": 0.0585
     },
     "giveaways_pg": {
-     "rank": 20,
+     "rank": 19,
      "value": 1.3235
     },
     "pace_sec": {
@@ -1498,7 +1498,7 @@
      "value": 0.4411
     },
     "third_down_rate": {
-     "rank": 27,
+     "rank": 26,
      "value": 0.3567
     }
    }
@@ -1541,7 +1541,7 @@
      "value": 0.0802
     },
     "epa_play": {
-     "rank": 10,
+     "rank": 9,
      "value": 0.0508
     },
     "explosive_rate": {
@@ -1561,7 +1561,7 @@
      "value": 26.9853
     },
     "proe": {
-     "rank": 10,
+     "rank": 9,
      "value": 0.5084
     },
     "red_zone_td_rate": {
@@ -1573,7 +1573,7 @@
      "value": -0.0112
     },
     "success_rate": {
-     "rank": 9,
+     "rank": 8,
      "value": 0.4629
     },
     "third_down_rate": {
@@ -1585,7 +1585,7 @@
   "CIN": {
    "defense": {
     "dropback_epa": {
-     "rank": 16,
+     "rank": 17,
      "value": 0.0598
     },
     "epa_play": {
@@ -1609,7 +1609,7 @@
      "value": 0.4611
     },
     "takeaways_pg": {
-     "rank": 15,
+     "rank": 16,
      "value": 1.2463
     }
    },
@@ -1648,7 +1648,7 @@
      "value": 0.6833
     },
     "rush_epa": {
-     "rank": 18,
+     "rank": 17,
      "value": -0.054
     },
     "success_rate": {
@@ -1680,7 +1680,7 @@
      "value": 20.9485
     },
     "rush_epa": {
-     "rank": 9,
+     "rank": 10,
      "value": -0.0577
     },
     "success_rate": {
@@ -1699,7 +1699,7 @@
      "value": -0.0319
     },
     "epa_play": {
-     "rank": 28,
+     "rank": 27,
      "value": -0.0527
     },
     "explosive_rate": {
@@ -1707,7 +1707,7 @@
      "value": 0.0556
     },
     "giveaways_pg": {
-     "rank": 19,
+     "rank": 18,
      "value": 1.3051
     },
     "pace_sec": {
@@ -1798,7 +1798,7 @@
      "value": 29.1661
     },
     "proe": {
-     "rank": 11,
+     "rank": 10,
      "value": 0.3964
     },
     "red_zone_td_rate": {
@@ -1838,7 +1838,7 @@
      "value": 20.011
     },
     "rush_epa": {
-     "rank": 10,
+     "rank": 11,
      "value": -0.0574
     },
     "success_rate": {
@@ -1846,7 +1846,7 @@
      "value": 0.4069
     },
     "takeaways_pg": {
-     "rank": 18,
+     "rank": 19,
      "value": 1.1728
     }
    },
@@ -2011,7 +2011,7 @@
    "games_current": 12,
    "offense": {
     "dropback_epa": {
-     "rank": 9,
+     "rank": 8,
      "value": 0.1246
     },
     "epa_play": {
@@ -2027,7 +2027,7 @@
      "value": 1.3934
     },
     "pace_sec": {
-     "rank": 15,
+     "rank": 14,
      "value": 30.7188
     },
     "points_pg": {
@@ -2075,11 +2075,11 @@
      "value": 20.4632
     },
     "rush_epa": {
-     "rank": 8,
+     "rank": 9,
      "value": -0.0594
     },
     "success_rate": {
-     "rank": 3,
+     "rank": 4,
      "value": 0.412
     },
     "takeaways_pg": {
@@ -2090,7 +2090,7 @@
    "games_current": 12,
    "offense": {
     "dropback_epa": {
-     "rank": 10,
+     "rank": 9,
      "value": 0.1122
     },
     "epa_play": {
@@ -2106,11 +2106,11 @@
      "value": 0.6287
     },
     "pace_sec": {
-     "rank": 11,
+     "rank": 10,
      "value": 30.5401
     },
     "points_pg": {
-     "rank": 10,
+     "rank": 9,
      "value": 24.3787
     },
     "proe": {
@@ -2173,7 +2173,7 @@
      "value": -0.124
     },
     "epa_play": {
-     "rank": 29,
+     "rank": 28,
      "value": -0.0559
     },
     "explosive_rate": {
@@ -2205,11 +2205,11 @@
      "value": 0.0095
     },
     "success_rate": {
-     "rank": 23,
+     "rank": 22,
      "value": 0.4275
     },
     "third_down_rate": {
-     "rank": 26,
+     "rank": 25,
      "value": 0.3597
     }
    }
@@ -2248,11 +2248,11 @@
    "games_current": 12,
    "offense": {
     "dropback_epa": {
-     "rank": 8,
+     "rank": 7,
      "value": 0.1334
     },
     "epa_play": {
-     "rank": 9,
+     "rank": 8,
      "value": 0.0666
     },
     "explosive_rate": {
@@ -2276,7 +2276,7 @@
      "value": -0.3226
     },
     "red_zone_td_rate": {
-     "rank": 16,
+     "rank": 15,
      "value": 0.583
     },
     "rush_epa": {
@@ -2308,7 +2308,7 @@
      "value": 0.0412
     },
     "points_allowed_pg": {
-     "rank": 1,
+     "rank": 2,
      "value": 16.4485
     },
     "rush_epa": {
@@ -2320,7 +2320,7 @@
      "value": 0.4217
     },
     "takeaways_pg": {
-     "rank": 17,
+     "rank": 18,
      "value": 1.2059
     }
    },
@@ -2347,7 +2347,7 @@
      "value": 29.1625
     },
     "points_pg": {
-     "rank": 12,
+     "rank": 11,
      "value": 23.9485
     },
     "proe": {
@@ -2355,7 +2355,7 @@
      "value": 6.1044
     },
     "red_zone_td_rate": {
-     "rank": 14,
+     "rank": 13,
      "value": 0.5843
     },
     "rush_epa": {
@@ -2406,7 +2406,7 @@
    "games_current": 12,
    "offense": {
     "dropback_epa": {
-     "rank": 11,
+     "rank": 10,
      "value": 0.1094
     },
     "epa_play": {
@@ -2474,7 +2474,7 @@
      "value": -0.0239
     },
     "success_rate": {
-     "rank": 14,
+     "rank": 15,
      "value": 0.4467
     },
     "takeaways_pg": {
@@ -2580,7 +2580,7 @@
      "value": 1.2132
     },
     "pace_sec": {
-     "rank": 12,
+     "rank": 11,
      "value": 30.5824
     },
     "points_pg": {
@@ -2655,7 +2655,7 @@
      "value": 0.0495
     },
     "giveaways_pg": {
-     "rank": 18,
+     "rank": 17,
      "value": 1.2426
     },
     "pace_sec": {
@@ -2692,157 +2692,157 @@
    "defense": {
     "dropback_epa": {
      "rank": 1,
-     "value": -0.0876
+     "value": -0.1014
     },
     "epa_play": {
-     "rank": 2,
-     "value": -0.0698
+     "rank": 1,
+     "value": -0.0794
     },
     "explosive_rate": {
      "rank": 3,
-     "value": 0.0421
+     "value": 0.0425
     },
     "points_allowed_pg": {
-     "rank": 2,
-     "value": 16.8971
+     "rank": 1,
+     "value": 16.4325
     },
     "rush_epa": {
-     "rank": 11,
-     "value": -0.054
+     "rank": 8,
+     "value": -0.0615
     },
     "success_rate": {
-     "rank": 4,
-     "value": 0.4122
+     "rank": 3,
+     "value": 0.4072
     },
     "takeaways_pg": {
      "rank": 4,
-     "value": 1.636
+     "value": 1.6574
     }
    },
-   "games_current": 12,
+   "games_current": 13,
    "offense": {
     "dropback_epa": {
      "rank": 28,
-     "value": -0.0589
+     "value": -0.0594
     },
     "epa_play": {
-     "rank": 27,
-     "value": -0.0521
+     "rank": 29,
+     "value": -0.057
     },
     "explosive_rate": {
      "rank": 22,
-     "value": 0.0515
+     "value": 0.051
     },
     "giveaways_pg": {
-     "rank": 17,
-     "value": 1.239
+     "rank": 20,
+     "value": 1.3426
     },
     "pace_sec": {
-     "rank": 10,
-     "value": 30.4558
+     "rank": 15,
+     "value": 30.7346
     },
     "points_pg": {
-     "rank": 24,
-     "value": 20.3088
+     "rank": 25,
+     "value": 19.7024
     },
     "proe": {
-     "rank": 17,
-     "value": -0.9606
+     "rank": 16,
+     "value": -0.7404
     },
     "red_zone_td_rate": {
      "rank": 26,
      "value": 0.4937
     },
     "rush_epa": {
-     "rank": 17,
-     "value": -0.0527
+     "rank": 22,
+     "value": -0.0665
     },
     "success_rate": {
-     "rank": 22,
-     "value": 0.4289
+     "rank": 23,
+     "value": 0.4264
     },
     "third_down_rate": {
-     "rank": 24,
-     "value": 0.3619
+     "rank": 27,
+     "value": 0.3545
     }
    }
   },
   "NE": {
    "defense": {
     "dropback_epa": {
-     "rank": 17,
-     "value": 0.0603
+     "rank": 16,
+     "value": 0.052
     },
     "epa_play": {
      "rank": 15,
-     "value": 0.0146
+     "value": 0.0056
     },
     "explosive_rate": {
-     "rank": 20,
-     "value": 0.0583
+     "rank": 19,
+     "value": 0.0575
     },
     "points_allowed_pg": {
      "rank": 13,
-     "value": 21.9559
+     "value": 21.2526
     },
     "rush_epa": {
      "rank": 7,
-     "value": -0.0661
+     "value": -0.0785
     },
     "success_rate": {
-     "rank": 15,
-     "value": 0.4474
+     "rank": 13,
+     "value": 0.4437
     },
     "takeaways_pg": {
-     "rank": 19,
-     "value": 1.1544
+     "rank": 15,
+     "value": 1.263
     }
    },
-   "games_current": 12,
+   "games_current": 13,
    "offense": {
     "dropback_epa": {
-     "rank": 7,
-     "value": 0.1355
+     "rank": 11,
+     "value": 0.1087
     },
     "epa_play": {
-     "rank": 8,
-     "value": 0.0679
+     "rank": 10,
+     "value": 0.0504
     },
     "explosive_rate": {
      "rank": 2,
-     "value": 0.0715
+     "value": 0.0702
     },
     "giveaways_pg": {
      "rank": 27,
-     "value": 1.5478
+     "value": 1.5744
     },
     "pace_sec": {
      "rank": 28,
-     "value": 31.7589
+     "value": 31.5913
     },
     "points_pg": {
-     "rank": 9,
-     "value": 24.8309
+     "rank": 12,
+     "value": 23.8997
     },
     "proe": {
-     "rank": 9,
-     "value": 0.9081
+     "rank": 11,
+     "value": -0.0307
     },
     "red_zone_td_rate": {
-     "rank": 12,
-     "value": 0.5929
+     "rank": 16,
+     "value": 0.5805
     },
     "rush_epa": {
-     "rank": 22,
-     "value": -0.0649
+     "rank": 23,
+     "value": -0.0721
     },
     "success_rate": {
-     "rank": 8,
-     "value": 0.4669
+     "rank": 9,
+     "value": 0.4588
     },
     "third_down_rate": {
      "rank": 14,
-     "value": 0.399
+     "value": 0.3944
     }
    }
   },
@@ -2900,15 +2900,15 @@
      "value": 29.5346
     },
     "points_pg": {
-     "rank": 25,
+     "rank": 24,
      "value": 19.75
     },
     "proe": {
-     "rank": 16,
+     "rank": 17,
      "value": -0.809
     },
     "red_zone_td_rate": {
-     "rank": 13,
+     "rank": 12,
      "value": 0.5919
     },
     "rush_epa": {
@@ -2952,7 +2952,7 @@
      "value": 0.4496
     },
     "takeaways_pg": {
-     "rank": 16,
+     "rank": 17,
      "value": 1.2206
     }
    },
@@ -2991,7 +2991,7 @@
      "value": 0.5978
     },
     "rush_epa": {
-     "rank": 21,
+     "rank": 20,
      "value": -0.0648
     },
     "success_rate": {
@@ -3070,7 +3070,7 @@
      "value": 0.4243
     },
     "rush_epa": {
-     "rank": 23,
+     "rank": 21,
      "value": -0.0663
     },
     "success_rate": {
@@ -3078,7 +3078,7 @@
      "value": 0.4484
     },
     "third_down_rate": {
-     "rank": 25,
+     "rank": 24,
      "value": 0.3605
     }
    }
@@ -3106,7 +3106,7 @@
      "value": -0.0205
     },
     "success_rate": {
-     "rank": 13,
+     "rank": 14,
      "value": 0.4438
     },
     "takeaways_pg": {
@@ -3133,7 +3133,7 @@
      "value": 1.0809
     },
     "pace_sec": {
-     "rank": 14,
+     "rank": 13,
      "value": 30.6735
     },
     "points_pg": {
@@ -3173,7 +3173,7 @@
      "value": -0.0238
     },
     "explosive_rate": {
-     "rank": 19,
+     "rank": 20,
      "value": 0.0582
     },
     "points_allowed_pg": {
@@ -3212,7 +3212,7 @@
      "value": 0.9081
     },
     "pace_sec": {
-     "rank": 13,
+     "rank": 12,
      "value": 30.5968
     },
     "points_pg": {
@@ -3248,7 +3248,7 @@
      "value": -0.07
     },
     "epa_play": {
-     "rank": 1,
+     "rank": 2,
      "value": -0.0742
     },
     "explosive_rate": {
@@ -3295,7 +3295,7 @@
      "value": 31.5115
     },
     "points_pg": {
-     "rank": 11,
+     "rank": 10,
      "value": 24.3529
     },
     "proe": {
@@ -3544,7 +3544,7 @@
      "value": 0.5511
     },
     "rush_epa": {
-     "rank": 20,
+     "rank": 19,
      "value": -0.0648
     },
     "success_rate": {
