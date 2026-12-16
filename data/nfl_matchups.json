@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:30:29+00:00",
+ "generated_at": "2026-12-16T06:18:23+00:00",
  "prior_season": 2025,
  "prior_weight_games": 4,
  "qbs": {
@@ -931,6 +931,42 @@
    "roof": "outdoors",
    "stadium": "Lumen Field",
    "surface": "fieldturf",
+   "week": 16
+  },
+  {
+   "away": "CIN",
+   "away_qb_id": null,
+   "away_qb_name": null,
+   "away_rest": 7,
+   "div_game": false,
+   "game_id": "2026_16_CIN_IND",
+   "gameday": "2026-12-26",
+   "gametime": "16:30",
+   "home": "IND",
+   "home_qb_id": null,
+   "home_qb_name": null,
+   "home_rest": 7,
+   "roof": "closed",
+   "stadium": "Lucas Oil Stadium",
+   "surface": "fieldturf",
+   "week": 16
+  },
+  {
+   "away": "WAS",
+   "away_qb_id": null,
+   "away_qb_name": null,
+   "away_rest": 7,
+   "div_game": false,
+   "game_id": "2026_16_WAS_MIN",
+   "gameday": "2026-12-26",
+   "gametime": "20:00",
+   "home": "MIN",
+   "home_qb_id": null,
+   "home_qb_name": null,
+   "home_rest": 7,
+   "roof": "dome",
+   "stadium": "U.S. Bank Stadium",
+   "surface": "sportturf",
    "week": 16
   }
  ],
