@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:11:01+00:00",
+ "generated_at": "2026-12-18T17:57:35+00:00",
  "prior_season": 2025,
  "prior_weight_games": 4,
  "qbs": {
@@ -268,10 +268,10 @@
    "team": "GB"
   },
   "00-0036355": {
-   "cpoe": -1.18,
-   "dropbacks_current": 372,
+   "cpoe": -1.38,
+   "dropbacks_current": 422,
    "dropbacks_prior": 566,
-   "epa_dropback": -0.0882,
+   "epa_dropback": -0.0932,
    "name": "J.Herbert",
    "team": "LAC"
   },
@@ -340,10 +340,10 @@
    "team": "KC"
   },
   "00-0037834": {
-   "cpoe": 6.98,
-   "dropbacks_current": 370,
+   "cpoe": 6.86,
+   "dropbacks_current": 405,
    "dropbacks_prior": 298,
-   "epa_dropback": 0.2683,
+   "epa_dropback": 0.2661,
    "name": "B.Purdy",
    "team": "SF"
   },
@@ -573,24 +573,6 @@
   }
  },
  "schedule": [
-  {
-   "away": "SF",
-   "away_qb_id": "00-0037834",
-   "away_qb_name": "Brock Purdy",
-   "away_rest": 4,
-   "div_game": false,
-   "game_id": "2026_15_SF_LAC",
-   "gameday": "2026-12-17",
-   "gametime": "20:15",
-   "home": "LAC",
-   "home_qb_id": "00-0036355",
-   "home_qb_name": "Justin Herbert",
-   "home_rest": 4,
-   "roof": "dome",
-   "stadium": "SoFi Stadium",
-   "surface": "matrixturf",
-   "week": 15
-  },
   {
    "away": "SEA",
    "away_qb_id": "00-0034869",
@@ -863,16 +845,16 @@
   },
   {
    "away": "HOU",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0039163",
+   "away_qb_name": "C.J. Stroud",
    "away_rest": 4,
    "div_game": false,
    "game_id": "2026_16_HOU_PHI",
    "gameday": "2026-12-24",
    "gametime": "20:15",
    "home": "PHI",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0039398",
+   "home_qb_name": "Joe Milton III",
    "home_rest": 5,
    "roof": "outdoors",
    "stadium": "Lincoln Financial Field",
@@ -881,16 +863,16 @@
   },
   {
    "away": "GB",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0036264",
+   "away_qb_name": "Jordan Love",
    "away_rest": 5,
    "div_game": true,
    "game_id": "2026_16_GB_CHI",
    "gameday": "2026-12-25",
    "gametime": "13:00",
    "home": "CHI",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0039918",
+   "home_qb_name": "Caleb Williams",
    "home_rest": 6,
    "roof": "outdoors",
    "stadium": "Soldier Field",
@@ -899,16 +881,16 @@
   },
   {
    "away": "BUF",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0034857",
+   "away_qb_name": "Josh Allen",
    "away_rest": 6,
    "div_game": false,
    "game_id": "2026_16_BUF_DEN",
    "gameday": "2026-12-25",
    "gametime": "16:30",
    "home": "DEN",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0039732",
+   "home_qb_name": "Bo Nix",
    "home_rest": 5,
    "roof": "outdoors",
    "stadium": "Empower Field at Mile High",
@@ -917,16 +899,16 @@
   },
   {
    "away": "LA",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0026498",
+   "away_qb_name": "Matthew Stafford",
    "away_rest": 5,
    "div_game": true,
    "game_id": "2026_16_LA_SEA",
    "gameday": "2026-12-25",
    "gametime": "20:15",
    "home": "SEA",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0034869",
+   "home_qb_name": "Sam Darnold",
    "home_rest": 6,
    "roof": "outdoors",
    "stadium": "Lumen Field",
@@ -935,16 +917,16 @@
   },
   {
    "away": "CIN",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0036442",
+   "away_qb_name": "Joe Burrow",
    "away_rest": 7,
    "div_game": false,
    "game_id": "2026_16_CIN_IND",
    "gameday": "2026-12-26",
    "gametime": "16:30",
    "home": "IND",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0039164",
+   "home_qb_name": "Anthony Richardson",
    "home_rest": 7,
    "roof": "closed",
    "stadium": "Lucas Oil Stadium",
@@ -953,16 +935,16 @@
   },
   {
    "away": "WAS",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0039910",
+   "away_qb_name": "Jayden Daniels",
    "away_rest": 7,
    "div_game": false,
    "game_id": "2026_16_WAS_MIN",
    "gameday": "2026-12-26",
    "gametime": "20:00",
    "home": "MIN",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0029604",
+   "home_qb_name": "Kirk Cousins",
    "home_rest": 7,
    "roof": "dome",
    "stadium": "U.S. Bank Stadium",
@@ -971,16 +953,16 @@
   },
   {
    "away": "TB",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0034855",
+   "away_qb_name": "Baker Mayfield",
    "away_rest": 7,
    "div_game": true,
    "game_id": "2026_16_TB_ATL",
    "gameday": "2026-12-27",
    "gametime": "13:00",
    "home": "ATL",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0027973",
+   "home_qb_name": "Andy Dalton",
    "home_rest": 7,
    "roof": "closed",
    "stadium": "Mercedes-Benz Stadium",
@@ -989,16 +971,16 @@
   },
   {
    "away": "CLE",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0040668",
+   "away_qb_name": "Shedeur Sanders",
    "away_rest": 7,
    "div_game": true,
    "game_id": "2026_16_CLE_BAL",
    "gameday": "2026-12-27",
    "gametime": "13:00",
    "home": "BAL",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0033119",
+   "home_qb_name": "Jacoby Brissett",
    "home_rest": 7,
    "roof": "outdoors",
    "stadium": "M&T Bank Stadium",
@@ -1007,16 +989,16 @@
   },
   {
    "away": "LAC",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0036355",
+   "away_qb_name": "Justin Herbert",
    "away_rest": 10,
    "div_game": false,
    "game_id": "2026_16_LAC_MIA",
    "gameday": "2026-12-27",
    "gametime": "13:00",
    "home": "MIA",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0040014",
+   "home_qb_name": "Kyle McCord",
    "home_rest": 7,
    "roof": "outdoors",
    "stadium": "Hard Rock Stadium",
@@ -1025,16 +1007,16 @@
   },
   {
    "away": "ARI",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0039577",
+   "away_qb_name": "Kedon Slovis",
    "away_rest": 7,
    "div_game": false,
    "game_id": "2026_16_ARI_NO",
    "gameday": "2026-12-27",
    "gametime": "13:00",
    "home": "NO",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0039376",
+   "home_qb_name": "Spencer Rattler",
    "home_rest": 7,
    "roof": "dome",
    "stadium": "Caesars Superdome",
@@ -1043,16 +1025,16 @@
   },
   {
    "away": "NE",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0038476",
+   "away_qb_name": "Tommy DeVito",
    "away_rest": 6,
    "div_game": true,
    "game_id": "2026_16_NE_NYJ",
    "gameday": "2026-12-27",
    "gametime": "13:00",
    "home": "NYJ",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0030565",
+   "home_qb_name": "Geno Smith",
    "home_rest": 7,
    "roof": "outdoors",
    "stadium": "MetLife Stadium",
@@ -1061,16 +1043,16 @@
   },
   {
    "away": "CAR",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0039150",
+   "away_qb_name": "Bryce Young",
    "away_rest": 7,
    "div_game": false,
    "game_id": "2026_16_CAR_PIT",
    "gameday": "2026-12-27",
    "gametime": "13:00",
    "home": "PIT",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0034771",
+   "home_qb_name": "Mason Rudolph",
    "home_rest": 7,
    "roof": "outdoors",
    "stadium": "Acrisure Stadium",
@@ -1079,16 +1061,16 @@
   },
   {
    "away": "TEN",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0040676",
+   "away_qb_name": "Cam Ward",
    "away_rest": 7,
    "div_game": false,
    "game_id": "2026_16_TEN_LV",
    "gameday": "2026-12-27",
    "gametime": "16:05",
    "home": "LV",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0041562",
+   "home_qb_name": "Fernando Mendoza",
    "home_rest": 7,
    "roof": "dome",
    "stadium": "Allegiant Stadium",
@@ -1097,16 +1079,16 @@
   },
   {
    "away": "SF",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0037834",
+   "away_qb_name": "Brock Purdy",
    "away_rest": 10,
    "div_game": false,
    "game_id": "2026_16_SF_KC",
    "gameday": "2026-12-27",
    "gametime": "16:25",
    "home": "KC",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0033873",
+   "home_qb_name": "Patrick Mahomes",
    "home_rest": 6,
    "roof": "outdoors",
    "stadium": "GEHA Field at Arrowhead Stadium",
@@ -1115,20 +1097,38 @@
   },
   {
    "away": "JAX",
-   "away_qb_id": null,
-   "away_qb_name": null,
+   "away_qb_id": "00-0036971",
+   "away_qb_name": "Trevor Lawrence",
    "away_rest": 7,
    "div_game": false,
    "game_id": "2026_16_JAX_DAL",
    "gameday": "2026-12-27",
    "gametime": "20:20",
    "home": "DAL",
-   "home_qb_id": null,
-   "home_qb_name": null,
+   "home_qb_id": "00-0033077",
+   "home_qb_name": "Dak Prescott",
    "home_rest": 7,
    "roof": "closed",
    "stadium": "AT&T Stadium",
    "surface": "matrixturf",
+   "week": 16
+  },
+  {
+   "away": "NYG",
+   "away_qb_id": "00-0039923",
+   "away_qb_name": "J.J. McCarthy",
+   "away_rest": 8,
+   "div_game": false,
+   "game_id": "2026_16_NYG_DET",
+   "gameday": "2026-12-28",
+   "gametime": "20:15",
+   "home": "DET",
+   "home_qb_id": "00-0033106",
+   "home_qb_name": "Jared Goff",
+   "home_rest": 8,
+   "roof": "dome",
+   "stadium": "Ford Field",
+   "surface": "fieldturf",
    "week": 16
   }
  ],
@@ -1216,7 +1216,7 @@
   "ATL": {
    "defense": {
     "dropback_epa": {
-     "rank": 22,
+     "rank": 21,
      "value": 0.071
     },
     "epa_play": {
@@ -1295,7 +1295,7 @@
   "BAL": {
    "defense": {
     "dropback_epa": {
-     "rank": 23,
+     "rank": 22,
      "value": 0.0732
     },
     "epa_play": {
@@ -1334,7 +1334,7 @@
      "value": 0.0167
     },
     "explosive_rate": {
-     "rank": 6,
+     "rank": 5,
      "value": 0.062
     },
     "giveaways_pg": {
@@ -1342,7 +1342,7 @@
      "value": 1.481
     },
     "pace_sec": {
-     "rank": 31,
+     "rank": 30,
      "value": 32.022
     },
     "points_pg": {
@@ -1453,7 +1453,7 @@
   "CAR": {
    "defense": {
     "dropback_epa": {
-     "rank": 20,
+     "rank": 19,
      "value": 0.0667
     },
     "epa_play": {
@@ -1753,7 +1753,7 @@
      "value": 0.4659
     },
     "rush_epa": {
-     "rank": 28,
+     "rank": 27,
      "value": -0.1055
     },
     "success_rate": {
@@ -1927,7 +1927,7 @@
   "DET": {
    "defense": {
     "dropback_epa": {
-     "rank": 19,
+     "rank": 18,
      "value": 0.0665
     },
     "epa_play": {
@@ -1943,7 +1943,7 @@
      "value": 23.0692
     },
     "rush_epa": {
-     "rank": 18,
+     "rank": 19,
      "value": -0.0286
     },
     "success_rate": {
@@ -1998,7 +1998,7 @@
      "value": 0.4905
     },
     "third_down_rate": {
-     "rank": 16,
+     "rank": 15,
      "value": 0.3942
     }
    }
@@ -2077,7 +2077,7 @@
      "value": 0.4434
     },
     "third_down_rate": {
-     "rank": 17,
+     "rank": 16,
      "value": 0.3937
     }
    }
@@ -2089,7 +2089,7 @@
      "value": -0.0062
     },
     "epa_play": {
-     "rank": 11,
+     "rank": 12,
      "value": -0.0047
     },
     "explosive_rate": {
@@ -2203,7 +2203,7 @@
      "value": -0.0423
     },
     "explosive_rate": {
-     "rank": 27,
+     "rank": 26,
      "value": 0.0467
     },
     "giveaways_pg": {
@@ -2282,7 +2282,7 @@
      "value": 0.0627
     },
     "explosive_rate": {
-     "rank": 7,
+     "rank": 6,
      "value": 0.0619
     },
     "giveaways_pg": {
@@ -2480,79 +2480,79 @@
   "LAC": {
    "defense": {
     "dropback_epa": {
-     "rank": 18,
-     "value": 0.0648
+     "rank": 23,
+     "value": 0.0759
     },
     "epa_play": {
      "rank": 17,
-     "value": 0.0256
+     "value": 0.0303
     },
     "explosive_rate": {
      "rank": 8,
-     "value": 0.05
+     "value": 0.0496
     },
     "points_allowed_pg": {
      "rank": 21,
-     "value": 24.6471
+     "value": 25.0
     },
     "rush_epa": {
-     "rank": 19,
-     "value": -0.0283
+     "rank": 17,
+     "value": -0.0291
     },
     "success_rate": {
      "rank": 13,
-     "value": 0.4396
+     "value": 0.4406
     },
     "takeaways_pg": {
-     "rank": 14,
-     "value": 1.3045
+     "rank": 13,
+     "value": 1.3431
     }
    },
-   "games_current": 13,
+   "games_current": 14,
    "offense": {
     "dropback_epa": {
      "rank": 30,
-     "value": -0.0801
+     "value": -0.084
     },
     "epa_play": {
      "rank": 32,
-     "value": -0.0701
+     "value": -0.0748
     },
     "explosive_rate": {
-     "rank": 26,
-     "value": 0.0467
+     "rank": 27,
+     "value": 0.0466
     },
     "giveaways_pg": {
      "rank": 32,
-     "value": 1.7612
+     "value": 1.7745
     },
     "pace_sec": {
-     "rank": 30,
-     "value": 31.9717
+     "rank": 31,
+     "value": 32.0886
     },
     "points_pg": {
      "rank": 31,
-     "value": 18.6817
+     "value": 18.8105
     },
     "proe": {
      "rank": 32,
-     "value": -7.9805
+     "value": -7.7936
     },
     "red_zone_td_rate": {
      "rank": 25,
-     "value": 0.5047
+     "value": 0.5257
     },
     "rush_epa": {
-     "rank": 27,
-     "value": -0.1018
+     "rank": 28,
+     "value": -0.1101
     },
     "success_rate": {
      "rank": 30,
-     "value": 0.4133
+     "value": 0.4154
     },
     "third_down_rate": {
-     "rank": 14,
-     "value": 0.3999
+     "rank": 19,
+     "value": 0.3828
     }
    }
   },
@@ -2583,7 +2583,7 @@
      "value": 0.4908
     },
     "takeaways_pg": {
-     "rank": 13,
+     "rank": 14,
      "value": 1.3391
     }
    },
@@ -2654,7 +2654,7 @@
      "value": 26.045
     },
     "rush_epa": {
-     "rank": 17,
+     "rank": 18,
      "value": -0.029
     },
     "success_rate": {
@@ -2867,7 +2867,7 @@
      "value": 0.4588
     },
     "third_down_rate": {
-     "rank": 15,
+     "rank": 14,
      "value": 0.3944
     }
    }
@@ -2954,7 +2954,7 @@
   "NYG": {
    "defense": {
     "dropback_epa": {
-     "rank": 21,
+     "rank": 20,
      "value": 0.0693
     },
     "epa_play": {
@@ -3025,7 +3025,7 @@
      "value": 0.4335
     },
     "third_down_rate": {
-     "rank": 19,
+     "rank": 18,
      "value": 0.3846
     }
    }
@@ -3076,7 +3076,7 @@
      "value": 0.0499
     },
     "giveaways_pg": {
-     "rank": 8,
+     "rank": 7,
      "value": 0.9792
     },
     "pace_sec": {
@@ -3207,7 +3207,7 @@
      "value": 19.6505
     },
     "rush_epa": {
-     "rank": 4,
+     "rank": 5,
      "value": -0.0849
     },
     "success_rate": {
@@ -3262,7 +3262,7 @@
      "value": 0.4186
     },
     "third_down_rate": {
-     "rank": 18,
+     "rank": 17,
      "value": 0.3913
     }
    }
@@ -3350,78 +3350,78 @@
    "defense": {
     "dropback_epa": {
      "rank": 13,
-     "value": 0.0232
+     "value": 0.0124
     },
     "epa_play": {
-     "rank": 12,
-     "value": -0.0004
+     "rank": 11,
+     "value": -0.009
     },
     "explosive_rate": {
      "rank": 5,
-     "value": 0.0458
+     "value": 0.0457
     },
     "points_allowed_pg": {
      "rank": 8,
-     "value": 20.3114
-    },
-    "rush_epa": {
-     "rank": 5,
-     "value": -0.0803
-    },
-    "success_rate": {
-     "rank": 16,
-     "value": 0.4489
-    },
-    "takeaways_pg": {
-     "rank": 5,
-     "value": 1.6194
-    }
-   },
-   "games_current": 13,
-   "offense": {
-    "dropback_epa": {
-     "rank": 1,
-     "value": 0.2671
-    },
-    "epa_play": {
-     "rank": 1,
-     "value": 0.1624
-    },
-    "explosive_rate": {
-     "rank": 5,
-     "value": 0.0632
-    },
-    "giveaways_pg": {
-     "rank": 7,
-     "value": 0.9654
-    },
-    "pace_sec": {
-     "rank": 23,
-     "value": 31.4083
-    },
-    "points_pg": {
-     "rank": 2,
-     "value": 29.3426
-    },
-    "proe": {
-     "rank": 6,
-     "value": 1.552
-    },
-    "red_zone_td_rate": {
-     "rank": 1,
-     "value": 0.7518
+     "value": 20.3497
     },
     "rush_epa": {
      "rank": 4,
-     "value": 0.0213
+     "value": -0.0902
+    },
+    "success_rate": {
+     "rank": 16,
+     "value": 0.4488
+    },
+    "takeaways_pg": {
+     "rank": 5,
+     "value": 1.6405
+    }
+   },
+   "games_current": 14,
+   "offense": {
+    "dropback_epa": {
+     "rank": 1,
+     "value": 0.2658
+    },
+    "epa_play": {
+     "rank": 1,
+     "value": 0.1585
+    },
+    "explosive_rate": {
+     "rank": 7,
+     "value": 0.0619
+    },
+    "giveaways_pg": {
+     "rank": 8,
+     "value": 1.0229
+    },
+    "pace_sec": {
+     "rank": 23,
+     "value": 31.3836
+    },
+    "points_pg": {
+     "rank": 2,
+     "value": 29.4346
+    },
+    "proe": {
+     "rank": 6,
+     "value": 1.7001
+    },
+    "red_zone_td_rate": {
+     "rank": 1,
+     "value": 0.7396
+    },
+    "rush_epa": {
+     "rank": 4,
+     "value": 0.0171
     },
     "success_rate": {
      "rank": 1,
-     "value": 0.5202
+     "value": 0.5161
     },
     "third_down_rate": {
      "rank": 1,
-     "value": 0.5125
+     "value": 0.5068
     }
    }
   },
